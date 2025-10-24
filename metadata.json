@@ -1,0 +1,5 @@
+{
+  "name": "Credential Parser Analyzer",
+  "description": "An advanced tool to analyze and test regex patterns for various credential log formats. It provides a detailed analysis of a Python parsing function and offers a smart, scalable regex-based parser for real-time extraction.",
+  "requestFramePermissions": []
+}
